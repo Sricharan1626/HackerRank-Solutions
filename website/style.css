@@ -1,0 +1,38 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0d1117;
+  color: #c9d1d9;
+}
+
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+aside {
+  width: 260px;
+  background: #161b22;
+  padding: 16px;
+  overflow-y: auto;
+}
+
+aside ul {
+  list-style: none;
+  padding: 0;
+}
+
+aside li {
+  cursor: pointer;
+  padding: 6px;
+}
+
+aside li:hover {
+  background: #21262d;
+}
+
+main {
+  flex: 1;
+  padding: 16px;
+  overflow: auto;
+}
